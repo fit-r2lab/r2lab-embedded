@@ -5,7 +5,8 @@ Description="Pull from git and run each repo's deploy/update.sh"
 Unit=run-updates.service
 Persistent=true
 # speed it up a bit
-OnCalendar=*:0/10
+OnCalendar=*:0/5
+# OnCalendar=*:0/10
 # OnCalendar=hourly
 
 [Install]
