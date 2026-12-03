@@ -1,5 +1,8 @@
 [Unit]
 Description="Pull from git and run each repo's deploy/update.sh"
+# the timer may fire right after boot, before github.com can be reached
+Wants=network-online.target
+After=network-online.target
 
 [Service]
 Type=oneshot
